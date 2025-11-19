@@ -1,0 +1,8 @@
+origin_airport,destination_airport,distance_km,average_duration_min
+GRU,GIG,361,55
+GIG,GRU,361,55
+BSB,CGH,875,95
+CGH,SSA,1458,130
+SSA,REC,676,85
+REC,GRU,2120,180
+POA,GRU,853,110

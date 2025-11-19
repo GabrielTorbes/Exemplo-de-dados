@@ -1,0 +1,15 @@
+airport_code,datetime,temperature,wind_speed,visibility_km,precipitation_mm,condition
+GRU,2025-01-10 08:00,22,12,8,2,Nublado
+GIG,2025-01-10 08:00,27,15,10,0,Claro
+BSB,2025-01-10 08:00,25,10,12,0,Claro
+CGH,2025-01-10 08:00,21,8,7,4,Chuva
+SSA,2025-01-10 08:00,30,20,15,0,Claro
+REC,2025-01-10 08:00,29,18,14,1,Parcial
+POA,2025-01-10 08:00,19,6,9,0,Claro
+GRU,2025-01-10 14:00,24,10,10,3,Chuva
+GIG,2025-01-10 14:00,28,13,11,0,Claro
+BSB,2025-01-10 14:00,26,9,12,0,Claro
+CGH,2025-01-10 14:00,23,7,8,5,Tempestade
+SSA,2025-01-10 14:00,31,16,15,0,Claro
+REC,2025-01-10 14:00,30,14,14,2,Parcial
+POA,2025-01-10 14:00,18,5,9,0,Claro
